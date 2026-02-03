@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>App Development | All-In-One Solution</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../styles/styles.css" />
+</head>
+<body>
+	<header class="header">
+		<div class="header-inner container">
+			<a class="brand" href="../../index.html">All-In-One Solution</a>
+			<nav class="nav">
+				<a href="../../index.html#services">Services</a>
+				<a href="../../index.html#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="container hero">
+			<div>
+				<div class="eyebrow">App Development</div>
+				<h1 class="hero-title">App Development</h1>
+				<p class="hero-sub">Mobile & native apps. Transform your ideas into powerful mobile experiences.</p>
+				<div class="hero-ctas"><a class="btn-primary" href="../../index.html#contact">Get a Quote</a></div>
+			</div>
+			<div class="hero-illustration">Mobile • Native • Cross-Platform</div>
+		</section>
+
+		<!-- SERVICES FEATURES -->
+		<section class="container section">
+			<div class="section-header">
+				<h2>Our App Development Services</h2>
+				<p class="muted">Cutting-edge mobile solutions for modern businesses</p>
+			</div>
+			<div class="features-grid">
+				<div class="feature-card">
+					<div class="feature-icon">🍎</div>
+					<h3>iOS Development</h3>
+					<p>Native iOS applications built with Swift for optimal performance and user experience.</p>
+				</div>
+				<div class="feature-card">
+					<div class="feature-icon">🤖</div>
+					<h3>Android Development</h3>
+					<p>Native Android applications developed with Kotlin for maximum device compatibility.</p>
+				</div>
+				<div class="feature-card">
+					<div class="feature-icon">🔄</div>
+					<h3>Cross-Platform Apps</h3>
+					<p>Efficient cross-platform solutions using React Native for both iOS and Android.</p>
+				</div>
+				<div class="feature-card">
+					<div class="feature-icon">📈</div>
+					<h3>App Store Optimization</h3>
+					<p>Strategic ASO to improve app visibility and downloads in app stores.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- FOUNDERS (team) -->
+		<section id="founders" class="container founders">
+			<div class="section-header">
+				<h2>Founder & Head of Mobile</h2>
+				<p class="muted">Meet the leader who heads App Development</p>
+			</div>
+			<div class="founders-grid" data-featured="Shankar ku Nanda">
+				<div class="founder-card">
+					<div class="founder-avatar"><img src="../../images/Shankar.jpeg" alt="Shankar ku Nanda"></div>
+					<div class="founder-info">
+						<div class="founder-name">Shankar ku Nanda</div>
+						<div class="founder-role">Founder &amp; Head of Mobile</div>
+						<div class="founder-team">App Development</div>
+						<div class="founder-bio">Builds robust mobile solutions and focuses on performant native experiences.</div>
+						<div class="founder-actions">
+							<a href="https://instagram.com/vikram.das" target="_blank" rel="noopener noreferrer" aria-label="Shankar on Instagram">
+								<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+								<span class="label">Instagram</span>
+							</a>
+							<a href="https://linkedin.com/in/vikram.das" target="_blank" rel="noopener noreferrer" aria-label="Shankar on LinkedIn">
+								<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+								<span class="label">LinkedIn</span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CALL TO ACTION -->
+		<section class="container section cta-section">
+			<div class="cta-content">
+				<h2>Ready to Build Your App?</h2>
+				<p>Let's create a mobile app that engages users and drives business growth.</p>
+				<a href="../../index.html#contact" class="btn-primary">Get Started Today</a>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div>© <span id="year"></span> All-In-One Solution</div>
+			<div class="small muted">Premium Multi-Domain Agency</div>
+		</div>
+	</footer>
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>

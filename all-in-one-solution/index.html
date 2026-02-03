@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-In-One Solution | Multi-Service Agency</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+<!-- Particles Background -->
+<div id="particles-js" class="particles-container"></div>
+
+<header class="header">
+  <div class="header-inner container">
+    <a class="brand" href="#">All-In-One Solution</a>
+
+    <button id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+        <path stroke="currentColor" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<body>
+<!-- Background video for Event Management (autoplays on capable devices, muted, playsinline) -->
+<div class="page-bg-media" aria-hidden="true">
+  <video id="event-bg-video" class="page-bg-video" playsinline muted autoplay loop preload="metadata" poster="..//assets/images/Event Management.mp4">
+    <!-- Primary: webm if available, fallback to mp4. Replace src with real assets in /videos or /assets/videos -->
+    <source src="..//all-in-one-solution/assets/images/AIO.mp4" type="video/webm">
+    <source src="..//all-in-one-solution/assets/images/AIO.mp4" type="video/mp4">
+    <!-- External fallback if you don't have files yet. Replace with your asset. -->
+    <!-- <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4"> -->
+    <!-- Last fallback: nothing - poster image will display -->
+  </video>
+</div>
+
+<!-- HERO -->
+<section class="container hero">
+  <div>
+    <div class="eyebrow">All Services • One Brand</div>
+
+    <h1 class="hero-title">The Complete Business Solution</h1>
+
+    <p class="hero-sub">
+      A multi-domain agency offering everything your business needs — from web development, construction, graphic design, to event management.
+    </p>
+
+    <div class="hero-ctas">
+      <a class="btn-primary" href="#services">Explore Services</a>
+      <a class="btn-secondary" href="#portfolio">View Portfolio</a>
+    </div>
+  </div>
+  <div class="hero-illustration">
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number" data-target="500">0</span>
+        <span class="stat-label">Projects Completed</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="50">0</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="10">0</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section id="stats" class="container section stats-section">
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon">🚀</div>
+      <div class="stat-number" data-target="500">0</div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">👥</div>
+      <div class="stat-number" data-target="50">0</div>
+      <div class="stat-label">Satisfied Clients</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🏆</div>
+      <div class="stat-number" data-target="25">0</div>
+      <div class="stat-label">Awards Won</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🌟</div>
+      <div class="stat-number" data-target="98">0</div>
+      <div class="stat-label">Client Satisfaction</div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section id="portfolio" class="container section">
+  <div class="section-header">
+    <h2>Our Portfolio</h2>
+    <p class="muted">Showcasing our best work across all services</p>
+  </div>
+
+  <div class="portfolio-grid">
+    <div class="portfolio-card bg-college">
+      <div class="portfolio-overlay">
+        <h3>College Fest Event</h3>
+        <p>Full-scale event management for university festival</p>
+        <a href="./event-management/index.html" class="btn-small">View Project</a>
+      </div>
+    </div>
+    <div class="portfolio-card bg-corporate">
+      <div class="portfolio-overlay">
+        <h3>Corporate Summit</h3>
+        <p>Professional event planning and execution</p>
+        <a href="./event-management/index.html" class="btn-small">View Project</a>
+      </div>
+    </div>
+    <div class="portfolio-card bg-wedding">
+      <div class="portfolio-overlay">
+        <h3>Wedding Celebration</h3>
+        <p>Elegant wedding event management</p>
+        <a href="./event-management/index.html" class="btn-small">View Project</a>
+      </div>
+    </div>
+    <div class="portfolio-card bg-product">
+      <div class="portfolio-overlay">
+        <h3>Product Launch</h3>
+        <p>Innovative product launch event</p>
+        <a href="./event-management/index.html" class="btn-small">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section id="testimonials" class="container section">
+  <div class="section-header">
+    <h2>What Our Clients Say</h2>
+    <p class="muted">Trusted by businesses worldwide</p>
+  </div>
+
+  <div class="testimonials-carousel">
+    <div class="testimonial-cards">
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          "All-In-One Solution transformed our brand identity completely. Their graphic design team delivered beyond expectations."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">S</div>
+          <div class="author-info">
+            <div class="author-name">Sarah Johnson</div>
+            <div class="author-company">Tech Startup CEO</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          "The web development service created a stunning, fast website that boosted our conversions by 40%."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div class="author-info">
+            <div class="author-name">Mike Chen</div>
+            <div class="author-company">E-commerce Director</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-content">
+          "Their event management for our corporate conference was flawless. Everything ran smoothly from start to finish."
+        </div>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div class="author-info">
+            <div class="author-name">Anna Rodriguez</div>
+            <div class="author-company">Corporate Events Manager</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER SECTION -->
+<section id="newsletter" class="container section newsletter-section">
+  <div class="newsletter-content">
+    <h2>Stay Updated</h2>
+    <p class="muted">Get the latest insights on digital marketing, design trends, and business growth strategies.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section id="services" class="container section">
+  <div class="section-header">
+    <h2>Our 11 Premium Services</h2>
+    <p class="muted">Each service opens its own dedicated website.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <a href="./event-management/index.html" class="service-card">
+      <span class="emoji">🎉</span>
+      <span class="title">Event Management</span>
+      <span class="desc">End-to-end event planning & execution</span>
+    </a>
+    <a href="./graphic-design/index.html" class="service-card">
+      <span class="emoji">🎨</span>
+      <span class="title">Graphic Design</span>
+      <span class="desc">Brand collateral and digital assets</span>
+    </a>
+    <a href="./web-development/index.html" class="service-card">
+      <span class="emoji">💻</span>
+      <span class="title">Web Development</span>
+      <span class="desc">Fast, modern web experiences</span>
+    </a>
+    <a href="./construction/index.html" class="service-card">
+      <span class="emoji">🏗</span>
+      <span class="title">Construction</span>
+      <span class="desc">Construction & site project delivery</span>
+    </a>
+    <a href="./architecture/index.html" class="service-card">
+      <span class="emoji">📐</span>
+      <span class="title">Architecture</span>
+      <span class="desc">Design-led, functional spaces</span>
+    </a>
+    <a href="./digital-marketing/index.html" class="service-card">
+      <span class="emoji">📱</span>
+      <span class="title">Digital Marketing</span>
+      <span class="desc">Growth, ads, and strategy</span>
+    </a>
+    <a href="./photography-videography/index.html" class="service-card">
+      <span class="emoji">📸</span>
+      <span class="title">Photography & Videography</span>
+      <span class="desc">Visual storytelling for brands</span>
+    </a>
+    <a href="./branding-identity/index.html" class="service-card">
+      <span class="emoji">🏷</span>
+      <span class="title">Branding & Identity</span>
+      <span class="desc">Memorable brand experiences</span>
+    </a>
+    <a href="./interior-design/index.html" class="service-card">
+      <span class="emoji">🏠</span>
+      <span class="title">Interior Designing</span>
+      <span class="desc">Beautiful, functional interiors</span>
+    </a>
+    <a href="./app-development/index.html" class="service-card">
+      <span class="emoji">📱</span>
+      <span class="title">App Development</span>
+      <span class="desc">Mobile & native apps</span>
+    </a>
+    <a href="./social-media-management/index.html" class="service-card">
+      <span class="emoji">📢</span>
+      <span class="title">Social Media Management</span>
+      <span class="desc">Content, growth & strategy</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- FOUNDERS -->
+<section id="founders" class="container founders">
+  <div class="section-header">
+    <h2>Founders & Team Leads</h2>
+    <p class="muted">Meet the experts who head each service team</p>
+  </div>
+
+  <div class="founders-grid">
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="../all-in-one-solution/assets/images/Sadashiv.jpeg" alt="Riya Verma"></div>
+      <div class="founder-info">
+        <div class="founder-name">Sadashiv Sahoo</div>
+        <div class="founder-role">Founder &amp; Event Director</div>
+        <div class="founder-team">Event Management</div>
+        <div class="founder-bio">Experienced event producer delivering large-scale corporate and consumer events.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/riya.example" target="_blank" rel="noopener noreferrer" aria-label="Riya on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/riya.example" target="_blank" rel="noopener noreferrer" aria-label="Riya on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Shreyash.jpeg" alt="Karan Singh"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shreyash Satyanand Kar</div>
+        <div class="founder-role">Founder &amp; Creative Director</div>
+        <div class="founder-team">Graphic Design</div>
+        <div class="founder-bio">A creative lead with a decade of experience in brand identity and design systems.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/karan.example" target="_blank" rel="noopener noreferrer" aria-label="Karan on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/karan.example" target="_blank" rel="noopener noreferrer" aria-label="Karan on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/shiba.jpeg" alt="Neha Patel"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shiba Narayan Dash</div>
+        <div class="founder-role">Founder &amp; Lead Developer</div>
+        <div class="founder-team">Web Development</div>
+        <div class="founder-bio">Builds performant, accessible web experiences and leads our frontend engineering team.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/neha.example" target="_blank" rel="noopener noreferrer" aria-label="Neha on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/neha.example" target="_blank" rel="noopener noreferrer" aria-label="Neha on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Aditya.jpeg" alt="Rahul Mehta"></div>
+      <div class="founder-info">
+        <div class="founder-name">Aditya Devraj Choudhary</div>
+        <div class="founder-role">Founder &amp; Operations Head</div>
+        <div class="founder-team">Construction</div>
+        <div class="founder-bio">Oversees our build and site operations with strong project management and safety expertise.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/rahul.example" target="_blank" rel="noopener noreferrer" aria-label="Rahul on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/rahul.example" target="_blank" rel="noopener noreferrer" aria-label="Rahul on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Shreyash.jpeg" alt="Arjun Rao"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shreyash Kar</div>
+        <div class="founder-role">Founder &amp; Principal Architect</div>
+        <div class="founder-team">Architecture</div>
+        <div class="founder-bio">Design-led architect focusing on sustainable, modern architecture solutions.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/arjun.rao" target="_blank" rel="noopener noreferrer" aria-label="Arjun on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/arjun-rao" target="_blank" rel="noopener noreferrer" aria-label="Arjun on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/aryan.jpeg" alt="Sana Khan"></div>
+      <div class="founder-info">
+        <div class="founder-name">Aryan Mohapatra</div>
+        <div class="founder-role">Founder &amp; Growth Lead</div>
+        <div class="founder-team">Digital Marketing</div>
+        <div class="founder-bio">Strategizes performance marketing and creative growth campaigns across channels.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/sana.khan" target="_blank" rel="noopener noreferrer" aria-label="Sana on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/sana-khan" target="_blank" rel="noopener noreferrer" aria-label="Sana on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="../all-in-one-solution/assets/images/Shreyash.jpeg" alt="Ishaan Roy"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shreyash Kar</div>
+        <div class="founder-role">Founder &amp; Director of Photography</div>
+        <div class="founder-team">Photography &amp; Videography</div>
+        <div class="founder-bio">A visual storyteller who captures brand narratives with cinematic precision.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/ishaan.roy" target="_blank" rel="noopener noreferrer" aria-label="Ishaan on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/ishaan-roy" target="_blank" rel="noopener noreferrer" aria-label="Ishaan on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Aditya.jpeg" alt="Maya Desai"></div>
+      <div class="founder-info">
+        <div class="founder-name">Aditya Devraj Choudhary </div>
+        <div class="founder-role">Founder &amp; Brand Strategist</div>
+        <div class="founder-team">Branding &amp; Identity</div>
+        <div class="founder-bio">Guides brand strategy and identity systems that help businesses stand out.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/maya.desai" target="_blank" rel="noopener noreferrer" aria-label="Maya on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/maya-desai" target="_blank" rel="noopener noreferrer" aria-label="Maya on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/shiba.jpeg" alt="Priya Kapoor"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shiba Narayan Dash</div>
+        <div class="founder-role">Founder &amp; Design Lead</div>
+        <div class="founder-team">Interior Designing</div>
+        <div class="founder-bio">Creates interior environments that are both beautiful and highly functional.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/priya.kapoor" target="_blank" rel="noopener noreferrer" aria-label="Priya on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/priya-kapoor" target="_blank" rel="noopener noreferrer" aria-label="Priya on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Shankar.jpeg" alt="Vikram Das"></div>
+      <div class="founder-info">
+        <div class="founder-name">Shankar ku Nanda </div>
+        <div class="founder-role">Founder &amp; Head of Mobile</div>
+        <div class="founder-team">App Development</div>
+        <div class="founder-bio">Builds robust mobile solutions and focuses on performant native experiences.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/vikram.das" target="_blank" rel="noopener noreferrer" aria-label="Vikram on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/vikram-das" target="_blank" rel="noopener noreferrer" aria-label="Vikram on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/aryan.jpeg" alt="Asha Reddy"></div>
+      <div class="founder-info">
+        <div class="founder-name">Aryan Mohapatra</div>
+        <div class="founder-role">Founder &amp; Social Lead</div>
+        <div class="founder-team">Social Media Management</div>
+        <div class="founder-bio">Leads social strategy and content operations with data-driven results.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/asha.reddy" target="_blank" rel="noopener noreferrer" aria-label="Asha on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/asha-reddy" target="_blank" rel="noopener noreferrer" aria-label="Asha on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <div class="founder-avatar"><img src="..//all-in-one-solution/assets/images/Sadashiv.jpeg" alt="Anil Shah"></div>
+      <div class="founder-info">
+        <div class="founder-name">Sadashiv Sahoo</div>
+        <div class="founder-role">Founder &amp; Print Director</div>
+        <div class="founder-team">Advertising &amp; Printing</div>
+        <div class="founder-bio">Expert in print production and campaign creation with long-standing industry relationships.</div>
+        <div class="founder-actions">
+          <a href="https://instagram.com/anil.shah" target="_blank" rel="noopener noreferrer" aria-label="Anil on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><path d="M16 11.37a4 4 0 1 1-7.99-.37 4 4 0 0 1 7.99.37z" stroke="currentColor" stroke-width="1.5"/><path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">Instagram</span>
+          </a>
+          <a href="https://linkedin.com/in/anil-shah" target="_blank" rel="noopener noreferrer" aria-label="Anil on LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 9v.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17v-4c0-.9.6-1.5 1.4-1.5s1.7.7 1.7 1.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container section">
+  <h2>About Us</h2>
+  <p class="muted">
+    All-In-One Solution is a multi-service platform created to provide businesses,
+    creators and organisations every service they need — under one brand.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container section">
+  <h2>Contact Us</h2>
+  <p class="muted">Have a project? Need a service? Want a quote?</p>
+
+  <div class="contact-box">
+    <p>Email: <strong>youremail@gmail.com</strong></p>
+    <p>Phone: <strong>+91 98765 43210</strong></p>
+    <a href="mailto:youremail@gmail.com" class="btn-primary">Contact Now</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© <span id="year"></span> All-In-One Solution</div>
+    <div class="small muted">Premium Multi-Domain Agency</div>
+  </div>
+</footer>
+
+<!-- Particles.js for background animation -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script src="script.js"></script>
+<script>
+// Initialize particles
+particlesJS('particles-js', {
+  particles: {
+    number: { value: 80, density: { enable: true, value_area: 800 } },
+    color: { value: '#f4d03f' },
+    shape: { type: 'circle' },
+    opacity: { value: 0.1, random: true },
+    size: { value: 3, random: true },
+    line_linked: { enable: true, distance: 150, color: '#f4d03f', opacity: 0.1, width: 1 },
+    move: { enable: true, speed: 2, direction: 'none', random: true, straight: false, out_mode: 'out' }
+  },
+  interactivity: {
+    detect_on: 'canvas',
+    events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' } },
+    modes: { repulse: { distance: 100, duration: 0.4 }, push: { particles_nb: 4 } }
+  },
+  retina_detect: true
+});
+
+// Counter animation
+function animateCounters() {
+  const counters = document.querySelectorAll('.stat-number');
+  counters.forEach(counter => {
+    const target = +counter.getAttribute('data-target');
+    const increment = target / 100;
+    let current = 0;
+
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        counter.textContent = target;
+        clearInterval(timer);
+      } else {
+        counter.textContent = Math.floor(current);
+      }
+    }, 30);
+  });
+}
+
+// Intersection Observer for animations
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('revealed');
+      if (entry.target.classList.contains('stats-section')) {
+        animateCounters();
+      }
+    }
+  });
+}, observerOptions);
+
+// Observe elements
+document.querySelectorAll('.service-card, .founder-card, .testimonial-card, .portfolio-card, .stat-card, .stats-section').forEach(el => {
+  observer.observe(el);
+});
+
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Testimonial carousel - now horizontal scrollable
+// No auto-cycling, smooth swipe enabled via CSS
+
+// Newsletter form submission
+document.querySelector('.newsletter-form')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const email = this.querySelector('input[type="email"]').value;
+  alert(`Thank you for subscribing! We'll send updates to ${email}`);
+  this.reset();
+});
+
+// Contact form submission
+document.querySelector('.contact-form')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Thank you for your message! We\'ll get back to you soon.');
+  this.reset();
+});
+
+// Mobile menu toggle
+document.getElementById('menuToggle')?.addEventListener('click', function() {
+  const nav = document.querySelector('.nav');
+  const isOpen = nav.classList.contains('open');
+
+  if (isOpen) {
+    nav.classList.remove('open');
+    this.setAttribute('aria-expanded', 'false');
+  } else {
+    nav.classList.add('open');
+    this.setAttribute('aria-expanded', 'true');
+  }
+});
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', function(e) {
+  const nav = document.querySelector('.nav');
+  const menuToggle = document.getElementById('menuToggle');
+
+  if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
+    nav.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }
+});
+
+// Year update
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
